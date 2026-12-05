@@ -14,11 +14,11 @@ abstract: >-
   revision process specification, and the fingerprint that lets a reader verify
   which version they are citing.
 authors:
-  - name: "（作者署名待填）"
+  - name: "Bryliant Exrerence"
     # TODO：拿到 ORCID 后填 given-names / family-names / orcid，并与论文首页逐字一致
 preferred-citation:
   type: article
   title: "The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition"
   year: 2026
   authors:
-    - name: "（作者署名待填）"
+    - name: "Bryliant Exrerence"
