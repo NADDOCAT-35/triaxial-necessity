@@ -33,7 +33,7 @@ Manuscript file: `02-三轴必要性_稿子-v0.4.6.md` · 57,524 B · sha256 `03
 
 ## [v0.4.5] — 2026-12-05 · tag `v0.4.5` · first public release
 
-Manuscript file: `02-三轴必要性_稿子-v0.4.5.md` · 57,929 B
+Manuscript file: [`archive/v0.4.5.md`](archive/v0.4.5.md) · 57,929 B
 
 ### Changed
 
