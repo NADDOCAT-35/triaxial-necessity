@@ -1,9 +1,3 @@
----
-title: "README · 论文仓库（02 三轴必要性）"
-type: README
-updated: 2026-12-05
-note: 仓库说明——版本看 git tag 与 SHA 指纹；本包不再维护手工快照（2026-12-05 改为 git 管版本）
----
 # The Necessity of the Triaxial Framework · 论文仓库
 
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
@@ -11,6 +5,8 @@ note: 仓库说明——版本看 git tag 与 SHA 指纹；本包不再维护手
 > **一句话**：**版本看 `git tag`，指纹看 `PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
 >
 > **仓库**：`github.com/naddocat/triaxial-necessity`（**一仓一篇**：这个仓只装 02 这一篇）
+>
+> **版本怎么管**：不再维护手工快照，改为 git 管版本（2026-12-05 起）。
 
 ## 三十秒上手
 
