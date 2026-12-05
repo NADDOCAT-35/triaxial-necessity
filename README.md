@@ -6,12 +6,14 @@
 > **To check a version**: `git tag` gives the version number, `PAPER-SHA256.txt` gives the hash of that version — if they agree, you are holding that exact text.
 
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
+>
 > **给谁看**：想读稿子的人、想核材料的人、想指出我哪里错了的人。
+>
 > **一句话**：**版本看 `git tag`，指纹看 `PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
 >
 > **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
 >
-> **版本怎么管**：不再维护手工快照，改为 git 管版本（2026-12-05 起）。**每一版改了什么，看 [`CHANGELOG.md`](CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
+> **版本怎么管**：用 git 管版本。**每一版改了什么，看 [`CHANGELOG.md`](CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
 
 ## 三十秒上手
 
@@ -62,20 +64,13 @@ SOP/                          改稿工艺（九道工序 ＋ 一个子工序；
 
 **这篇论文曾经过一次外部审计**（审计针对 v0.3.5，结论为 major revision），作者已逐条回应并改到当前版本。
 
-**审计原文不放进本仓库**，理由三条：①那是**别人写的评审文字**，公开需经对方同意；②它审的是旧版，公开会让读者拿旧判词对当前稿；③它属于"路"不属于"结论"——**路径留在工作夹，仓库只留结论与可核材料**。
+**审计原文不放进本仓库**，理由两条：①那是**别人写的评审文字**，公开需经对方同意；②它审的是旧版，公开会让读者拿旧判词对当前稿。
 
 **所以本仓库里没有 `audit/` 目录，这是有意的**，不是遗漏。
 
-## 两条硬规矩
+## 一条硬规矩
 
-1. **引用请带版本号与指纹**——只说"这篇论文"等于没说是哪一版；`CITATION.cff` 与 `PAPER-SHA256.txt` 一起给。
-2. **正文只在一处改**——改稿回工作夹，改完**一次提交**并**打新 tag**；不再手工导出快照（`revised/` 那套已于 2026-12-05 停用）。
-
-## 2026-12-05 变更：手工快照 → git 版本
-
-原设计里 `revised/` 是"改过的快照"，每次人工导出、每次要同步改 `CITATION.cff` 与指纹——**结果就是 12-05 当天发现 CITATION 停在 v0.3.10.9 而正文已到 v0.4.5**。
-
-**现在改用 git 本身**：提交历史就是快照，`tag` 就是版本号，指纹由构建时计算。**少一处手工，就少一处漂移。**
+**引用请带版本号与指纹**——只说"这篇论文"等于没说是哪一版；`CITATION.cff` 与 `PAPER-SHA256.txt` 一起给。
 
 ## 许可与引用
 
