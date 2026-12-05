@@ -1,0 +1,25 @@
+# 编译中间产物（可由源码重生成）
+*.aux
+*.bbl
+*.blg
+*.dvi
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+*.toc
+
+# 大件与第三方
+DeepSeek对话_*.pdf
+user-manual.pdf
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 发布包内不进仓的东西（若有）
+Backup/
+*.zip
