@@ -1,9 +1,10 @@
----
-title: "SOP · 论文改稿工艺的发布副本"
-type: README
-updated: 2026-12-01
-note: 这一份是副本；正本在知识库。副本带指纹，正本改了就重新导出，别在这里改。
----
+> **English**: three files — `论文改稿工艺.md` (the workflow itself), `README.md` (this file: what is here, and why
+> it is a copy), `SHA256.txt` (hash of the workflow file).
+> **The workflow is not the paper**: it records how the text was revised, not what the text argues.
+> **In short**: this folder holds the revision workflow that produced the manuscript — in Chinese, because it is the
+> author's working language. Referenced internals (`台账`, `建议档`, `02-三轴必要性_*`) live in the author's private
+> vault and are not included here. For what changed between manuscript versions, read [`../CHANGELOG.md`](../CHANGELOG.md).
+
 # `SOP/` · 工艺文件（发布副本）
 
 > **这是什么**：一篇长论文从草稿到可放行，中间必过的九道工序。
