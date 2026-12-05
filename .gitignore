@@ -23,3 +23,20 @@ desktop.ini
 # 发布包内不进仓的东西（若有）
 Backup/
 *.zip
+# ==== 2026-12-05：以下类别明确不进仓（判据见 README「不进仓的五类」）====
+# 第三方版权：Springer Nature 模板与样式
+sn-jnl.cls
+sn-*.bst
+# 私人过程件
+*修改建议*
+*台账*
+*查重*
+Cover?Letter*
+# 第三方文献摘录
+*文献材料*
+# 备份与历史
+_backup/
+*.bak
+# 大件
+*.pdf
+*.eps
