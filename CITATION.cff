@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "引用请注明版本号（git tag）与 `PAPER-SHA256.txt` 里的指纹；不同版本结论可能不同。"
 title: "The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition"
-version: "0.4.5"
-date-released: "2026-12-05"
+version: "0.4.6"
+date-released: "2026-12-06"
 license: CC-BY-4.0
 repository-code: "https://github.com/NADDOCAT-35/triaxial-necessity"
 type: article

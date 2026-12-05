@@ -12,8 +12,8 @@
 
 | 你想…… | 去 |
 | :-- | :-- |
-| **读现在的稿子** | `02-三轴必要性_稿子-v0.4.5.md` |
-| 读某一版旧稿 | `git tag` 列版本 → `git checkout v0.4.5` |
+| **读现在的稿子** | `02-三轴必要性_稿子-v0.4.6.md` |
+| 读某一版旧稿 | `git tag` 列版本 → `git checkout v0.4.6` |
 | **确认你引的这版和我这版相同** | `PAPER-SHA256.txt`（sha256 ＋ 字节数） |
 | 知道我是怎么改的 | `SOP/论文改稿工艺.md`（九道工序，每道五段） |
 | 引用 | `CITATION.cff`（版本、日期、许可、作者） |
@@ -23,19 +23,19 @@
 **一道版本 ＝ 一个 git tag ＋ 一行指纹**：
 
 ```
-tag v0.4.5         ← 版本号
+tag v0.4.6         ← 版本号
 PAPER-SHA256.txt   ← 该版正文的 sha256 与字节数
 ```
 
-**判据**：`git checkout v0.4.5` 之后算 sha256，**必须与 `PAPER-SHA256.txt` 一致**。不一致＝你手上那版不是这一版。
+**判据**：`git checkout v0.4.6` 之后算 sha256，**必须与 `PAPER-SHA256.txt` 一致**。不一致＝你手上那版不是这一版。
 
 ```powershell
 # 校验工作区文件（Windows）
-(Get-FileHash "02-三轴必要性_稿子-v0.4.5.md" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "02-三轴必要性_稿子-v0.4.6.md" -Algorithm SHA256).Hash.ToLower()
 ```
 ```bash
 # 校验仓库里的 blob（跨平台，最可靠）
-git cat-file blob v0.4.5:02-三轴必要性_稿子-v0.4.5.md | sha256sum
+git cat-file blob v0.4.6:02-三轴必要性_稿子-v0.4.6.md | sha256sum
 ```
 
 **一个坑（2026-12-05 踩过）**：**别用 PowerShell 的 `>` 重定向取 blob 再算哈希**——它会改换行/加 BOM，算出来的哈希与记录不符，看着像"文档坏了"，其实是**校验工具坏了**。要重定向就用 `cmd /c "git cat-file blob ... > 文件"`，或者直接用上面的管道版。
@@ -43,7 +43,7 @@ git cat-file blob v0.4.5:02-三轴必要性_稿子-v0.4.5.md | sha256sum
 ## 里面有什么
 
 ```
-02-三轴必要性_稿子-v0.4.5.md   正文（当前版）
+02-三轴必要性_稿子-v0.4.6.md   正文（当前版）
 PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
