@@ -2,7 +2,7 @@
 
 > **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, eight turning-point drafts, a CHANGELOG, and the revision workflow.
 > **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
-> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript. The claim is not "these are the only three", it is that **a failure in any one of them is distinguishable from a failure in the others** (see §4.3 and §5.4).
+> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,521 words, 57,524 bytes). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in §5.4 what would count as refuting it.
 > **To check a version**: `git tag` gives the version number, `PAPER-SHA256.txt` gives the hash of that version — if they agree, you are holding that exact text.
 
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
