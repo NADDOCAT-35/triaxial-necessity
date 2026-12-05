@@ -8,7 +8,8 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 
 | | |
 | :-- | :-- |
-| Released versions (git tags) | **`v0.4.5`, `v0.4.6` only** |
+| Released versions (git tags) | **`v0.4.5`, `v0.4.6`** |
+| GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged and archived, but has no Release page) |
 | Eight turning-point versions | plain files in [`archive/`](archive/) — **not tagged, not released** |
 | Full 32-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
 | Which version you hold | `git tag`, cross-checked against `PAPER-SHA256.txt` |
@@ -31,7 +32,7 @@ Manuscript file: `02-三轴必要性_稿子-v0.4.6.md` · 57,524 B · sha256 `03
 - Heading levels normalised to one H1 (the title), H2 for chapters, H3 for sections — so the rendered outline works on GitHub.
 - `PAPER-SHA256.txt` recalculated for this version.
 
-## [v0.4.5] — 2026-12-05 · tag `v0.4.5` · first public release
+## [v0.4.5] — 2026-12-05 · tag `v0.4.5` · first public version (no separate Release)
 
 Manuscript file: [`archive/v0.4.5.md`](archive/v0.4.5.md) · 57,929 B
 
