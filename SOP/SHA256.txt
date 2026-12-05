@@ -1,3 +1,3 @@
-sha256: bfd3269e2940a4fa898a4c7d24f18c84d076432404ae3ca68cb797eb964d5d8e
+sha256: 9206d49c9b98458ef4bf4cf396bab38c40c3372e32da1707315d8ad2e8f71e09
 source: E:/WOLFs/02_知识/文档与写作/文字与文风/论文改稿工艺.md
-bytes: 29481
+bytes: 29835
