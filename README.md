@@ -1,10 +1,15 @@
 # The Necessity of the Triaxial Framework · 论文仓库
 
+> **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, eight turning-point drafts, a CHANGELOG, and the revision workflow.
+> **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
+> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript. The claim is not "these are the only three", it is that **a failure in any one of them is distinguishable from a failure in the others** (see §4.3 and §5.4).
+> **To check a version**: `git tag` gives the version number, `PAPER-SHA256.txt` gives the hash of that version — if they agree, you are holding that exact text.
+
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
 > **给谁看**：想读稿子的人、想核材料的人、想指出我哪里错了的人。
 > **一句话**：**版本看 `git tag`，指纹看 `PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
 >
-> **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 02 这一篇）
+> **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
 >
 > **版本怎么管**：不再维护手工快照，改为 git 管版本（2026-12-05 起）。**每一版改了什么，看 [`CHANGELOG.md`](CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
 
@@ -44,11 +49,13 @@ git cat-file blob v0.4.6:02-三轴必要性_稿子-v0.4.6.md | sha256sum
 ## 里面有什么
 
 ```
-02-三轴必要性_稿子-v0.4.6.md   正文（当前版）
+02-三轴必要性_稿子-v0.4.6.md   正文（当前版，英文）
 PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
-SOP/                          改稿工艺（九道工序）
+CHANGELOG.md                  两个发布版改了什么（英文）
+archive/                      八个转折点版本 ＋ 英文索引 ＋ 中文全谱
+SOP/                          改稿工艺（九道工序 ＋ 一个子工序；中文）
 ```
 
 ## 一件"有但不公开"的事
