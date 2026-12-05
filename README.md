@@ -29,7 +29,18 @@ tag v0.4.5         ← 版本号
 PAPER-SHA256.txt   ← 该版正文的 sha256 与字节数
 ```
 
-**判据**：`git checkout v0.4.5` 之后，`Get-FileHash 02-三轴必要性_稿子-v0.4.5.md`（或 `sha256sum`）**必须与 `PAPER-SHA256.txt` 一致**。不一致＝你手上那版不是这一版。
+**判据**：`git checkout v0.4.5` 之后算 sha256，**必须与 `PAPER-SHA256.txt` 一致**。不一致＝你手上那版不是这一版。
+
+```powershell
+# 校验工作区文件（Windows）
+(Get-FileHash "02-三轴必要性_稿子-v0.4.5.md" -Algorithm SHA256).Hash.ToLower()
+```
+```bash
+# 校验仓库里的 blob（跨平台，最可靠）
+git cat-file blob v0.4.5:02-三轴必要性_稿子-v0.4.5.md | sha256sum
+```
+
+**一个坑（2026-12-05 踩过）**：**别用 PowerShell 的 `>` 重定向取 blob 再算哈希**——它会改换行/加 BOM，算出来的哈希与记录不符，看着像"文档坏了"，其实是**校验工具坏了**。要重定向就用 `cmd /c "git cat-file blob ... > 文件"`，或者直接用上面的管道版。
 
 ## 里面有什么
 
