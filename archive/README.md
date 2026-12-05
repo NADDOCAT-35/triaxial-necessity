@@ -1,6 +1,6 @@
 # Archive — turning-point versions
 
-**Eight versions, not thirty-four.** This folder keeps the versions in which the argument or its structure
+**Eight versions, not thirty-two.** This folder keeps the versions in which the argument or its structure
 actually changed; the rest are documented in [`LINEAGE-CN.md`](LINEAGE-CN.md) but not shipped as files.
 
 All files here were processed the same way as the current manuscript: **internal YAML header removed, title moved
