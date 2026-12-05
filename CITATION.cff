@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "引用请注明版本号（git tag）与 `PAPER-SHA256.txt` 里的指纹；不同版本结论可能不同。"
+title: "The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition"
+version: "0.4.5"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+type: article
+abstract: >-
+  A transcendental account of the three axes — Form, Content, and Narrative —
+  that any graspable being necessarily exhibits. The argument asks not what is
+  found in experience but what must be the case for anything to be grasped at
+  all. This repository holds the manuscript, its version history (see tags), the
+  revision process specification, and the fingerprint that lets a reader verify
+  which version they are citing.
+authors:
+  - name: "（作者署名待填）"
+    # TODO：拿到 ORCID 后填 given-names / family-names / orcid，并与论文首页逐字一致
+preferred-citation:
+  type: article
+  title: "The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition"
+  year: 2026
+  authors:
+    - name: "（作者署名待填）"
