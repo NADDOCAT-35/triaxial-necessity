@@ -15,7 +15,7 @@ to the first line, heading levels normalised to H1/H2/H3. The body text is uncha
 | [v0.4.2](v0.4.2.md) | 56,086 | `015c27905024` | **Argumentative-level revision (6 items)**: §4.3 now admits the claim is analytic, "stipulation not derivation", presupposition ≠ identity, the three laws restricted to description |
 | [v0.4.3](v0.4.3.md) | 57,041 | `df0fe014c546` | **Structural reorganisation**: the whole operational layer moved into `Appendix A`; the body keeps only pointer sentences |
 | [v0.4.4](v0.4.4.md) | 57,812 | `38ac0d6a61b3` | **analytic / transcendental split** in §4.3; appendix conventions rewritten; defensive qualifications removed from §5.3; §7 rewritten |
-| [v0.4.5](v0.4.5.md) | 57,929 | `8808eae5f62a` | **First public release** (tag `v0.4.5`); identical to the tagged snapshot |
+| [v0.4.5](v0.4.5.md) | 57,929 | `8808eae5f62a` | **First public version** (tag `v0.4.5`; no separate Release page); identical to the tagged snapshot |
 
 ## Criterion: what counts as a turning point
 
@@ -37,6 +37,6 @@ Under that criterion the following are deliberately **not** shipped:
 
 - **Per-version notes for all 32 versions** (what changed, on what basis): [`LINEAGE-CN.md`](LINEAGE-CN.md) (Chinese)
 - **Release-level summary in English**: [`../CHANGELOG.md`](../CHANGELOG.md)
-- **Which version you hold**: `git tag` (only `v0.4.5` and `v0.4.6` are tagged) cross-checked against `PAPER-SHA256.txt`
+- **Which version you hold**: `git tag` (`v0.4.5` and `v0.4.6` are tagged; **only `v0.4.6` has a GitHub Release**) cross-checked against `PAPER-SHA256.txt`
 
 **Nothing in this folder is a release**: no tags, and none of these files is covered by `PAPER-SHA256.txt`.
