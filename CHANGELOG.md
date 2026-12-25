@@ -13,13 +13,13 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 
 | | |
 | :-- | :-- |
-| Released versions (git tags) | **`v0.4.5`, `v0.4.6`** |
+| Released versions (git tags) | **`v0.4.5`, `v0.4.6`, `v0.5.4`** |
 | GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged, but is not in the current archive and has no Release page) |
 | Ten turning-point versions | plain files in [`archive/`](archive/) — **not tagged, not released** (current v0.5.4 stays in the repository root) |
 | Full 36-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
 | Which version you hold | `git tag`, cross-checked against `PAPER-SHA256.txt` |
 
-## [v0.5.4] — 2026-12-24 · current working version (no tag yet)
+## [v0.5.4] — 2026-12-25 · current version (tagged)
 
 Manuscript file: `02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
 
@@ -89,7 +89,7 @@ Fixed in v0.4.6; the historical snapshot was cleaned as well.
 
 ## Earlier versions
 
-`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.4` are **not** tagged; `v0.4.5` and `v0.4.6` are tagged. Ten versions — the first and last of each minor series, excluding the current v0.5.4 — are kept as
+`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.3` are **not** tagged; `v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged. Ten versions — the first and last of each minor series, excluding the current v0.5.4 — are kept as
 plain files under [`archive/`](archive/); the remaining ones are documented, version by version, in
 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md).
 
