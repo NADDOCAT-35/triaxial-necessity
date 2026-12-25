@@ -15,7 +15,7 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 | :-- | :-- |
 | Released versions (git tags) | **`v0.4.5`, `v0.4.6`, `v0.5.4`** |
 | GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged, but is not in the current archive and has no Release page) |
-| Ten turning-point versions | plain files in [`archive/`](archive/) — **not tagged, not released** (current v0.5.4 stays in the repository root) |
+| Nine turning-point versions | plain files in [`archive/`](archive/) — **eight are not tagged; `v0.4.6` also has a tag and GitHub Release** (current v0.5.4 stays in the repository root) |
 | Full 36-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
 | Which version you hold | `git tag`, cross-checked against `PAPER-SHA256.txt` |
 
@@ -35,7 +35,7 @@ Manuscript file: `v0.5.3` was removed from `archive/` under the v0.5 first/last 
 ### Changed
 
 - Executed `修改建议-v0.5.2` (15 items): three posture edits, six light-repetition edits, four editorial items, and two paragraph merges.
-- No argumentative turn; this is the last archived version before the current v0.5.4.
+- No argumentative turn; this is the last version before the current v0.5.4; it was removed from the archive.
 
 ## [v0.5.2] — 2026-12-24 · working version (not archived, no tag)
 

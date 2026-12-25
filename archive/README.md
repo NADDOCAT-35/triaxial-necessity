@@ -7,7 +7,7 @@ updated: 2026-12-25
 
 **Nine versions, not thirty-six.** This folder keeps the first and last version of each closed minor
 series (`v0.1`–`v0.4`), plus the opening `v0.5.1`; the current `v0.5.4` (tagged) lives at the repository root.
-the rest are documented in [`LINEAGE-CN.md`](LINEAGE-CN.md) but not shipped as files.
+The rest are documented in [`LINEAGE-CN.md`](LINEAGE-CN.md) but not shipped as files.
 
 All files here were processed the same way as the current manuscript: **the author's wiki-style metadata block at the top was removed, the title moved to the first line, and heading levels normalised to H1/H2/H3. The body text is unchanged.**
 
@@ -49,4 +49,4 @@ Under that criterion the following are deliberately **not** shipped:
 - **Release-level summary in English**: [`../CHANGELOG.md`](../CHANGELOG.md)
 - **Which version you hold**: for released versions, `git tag` (`v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged; **only `v0.4.6` has a GitHub Release**); for the current version, the filename; cross-check against `PAPER-SHA256.txt`
 
-**Nothing in this folder is a release**: no tags, and none of these files is covered by `PAPER-SHA256.txt`.
+**Nothing in this folder is an independently tagged release**: archive files are not separate tag objects; `v0.4.6` corresponds to the existing tag and GitHub Release, while the others are untagged. None of these files is covered by `PAPER-SHA256.txt`.
