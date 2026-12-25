@@ -30,7 +30,7 @@ The `v0.5.4` English build uses the Springer `sn-jnl` class with **pdfLaTeX** (1
 
 Never edit an old compiled TeX in place. Copy from the template and fill the current body. The English v0.5.4 PDF is an 18-page projection with 42 references (`thebibliography`, not BibTeX) and no separate bibliography run.
 
-The frozen PDF is published as [`manuscript/02-三轴必要性_稿子-v0.5.4.pdf`](../manuscript/02-三轴必要性_稿子-v0.5.4.pdf); its internal build label is `ver6`. It is a build product, not the canonical text.
+The frozen PDF is published as [`manuscript/02-三轴必要性_稿子-v0.5.4.pdf`](../manuscript/02-三轴必要性_稿子-v0.5.4.pdf); its internal build label is `ver6`. The repository copy is a cleaned PDF 1.4 with object streams disabled so GitHub's inline viewer can render it; the page content is unchanged. It is a build product, not the canonical text.
 
 ## Build commands
 
