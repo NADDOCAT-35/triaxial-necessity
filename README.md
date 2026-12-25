@@ -42,6 +42,10 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 > **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
 >
 > **版本怎么管**：用 git 管版本。**每一版改了什么，看 [`CHANGELOG.md`](CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
+>
+> **项目起点**：**2026-12-05**——首个公开版本 `v0.4.5`；此前的稿子只作为版本谱系中的早期草稿，不作为这个公开项目的起点。
+
+> **Project start**: **2026-12-05** — the first public version, `v0.4.5`; earlier drafts are part of the lineage only, not the start of this public project.
 
 ## 三十秒上手
 
