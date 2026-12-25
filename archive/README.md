@@ -6,7 +6,7 @@ updated: 2026-12-25
 # Archive — turning-point versions
 
 **Ten versions, not thirty-six.** This folder keeps the first version, and the last version before the
-current working version, of each minor series (`v0.1`–`v0.5`). The current `v0.5.4` lives in the repository root;
+current version, of each minor series (`v0.1`–`v0.5`). The current `v0.5.4` (tagged) lives in the repository root;
 the rest are documented in [`LINEAGE-CN.md`](LINEAGE-CN.md) but not shipped as files.
 
 All files here were processed the same way as the current manuscript: **the author's wiki-style metadata block at the top was removed, the title moved to the first line, and heading levels normalised to H1/H2/H3. The body text is unchanged.**
@@ -27,7 +27,7 @@ All files here were processed the same way as the current manuscript: **the auth
 ## Criterion: what counts as a turning point
 
 > **A version is archived if it is the first version, or the last version before the current working
-> version, of a minor series (`V.X`).** The current `v0.5.4` lives in the repository root, not here.
+> version, of a minor series (`V.X`).** The current `v0.5.4` (tagged) lives in the repository root, not here.
 
 Under that criterion the following are deliberately **not** shipped:
 
@@ -40,13 +40,13 @@ Under that criterion the following are deliberately **not** shipped:
 | `v0.4.2`–`v0.4.4` | Interior rounds of 0.4: argument and structure changes, but not the first or last of the series; history remains in `LINEAGE-CN.md` |
 | `v0.4.5` | First public version, but not the first or last archived version of 0.4; its tag `v0.4.5` remains |
 | `v0.5.2` | Interior round of 0.5; before the last archived version v0.5.3 |
-| `v0.5.4` | The current working version — it lives in the repository root, not here |
+| `v0.5.4` | The current tagged version — it lives in the repository root, not here |
 | `v0.2.2 (无文献论证版)`, `v0.3.1 (无文献论证版)` | Reading variants with the citations stripped out; they test the skeleton, not the paper |
 
 ## Where the full record is
 
 - **Per-version notes for all 36 versions** (what changed, on what basis): [`LINEAGE-CN.md`](LINEAGE-CN.md) (Chinese)
 - **Release-level summary in English**: [`../CHANGELOG.md`](../CHANGELOG.md)
-- **Which version you hold**: for released versions, `git tag` (`v0.4.5` and `v0.4.6` are tagged; **only `v0.4.6` has a GitHub Release**); for the current working version, the filename; cross-check against `PAPER-SHA256.txt`
+- **Which version you hold**: for released versions, `git tag` (`v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged; **only `v0.4.6` has a GitHub Release**); for the current version, the filename; cross-check against `PAPER-SHA256.txt`
 
 **Nothing in this folder is a release**: no tags, and none of these files is covered by `PAPER-SHA256.txt`.
