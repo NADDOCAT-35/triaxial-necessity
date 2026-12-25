@@ -29,23 +29,26 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 ## 仓库说明
 
 > **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, nine turning-point drafts, a CHANGELOG, and the revision workflow.
-> **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
-> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,133 words, 53,677 bytes in this repository's sanitised copy). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in Appendix §III what would count as refuting it.
-> **To check a version**: for a released version, `git tag` gives the version number; for the current working version, the filename does. `manuscript/PAPER-SHA256.txt` gives the hash — if they agree, you are holding that exact text.
-
+>
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
+>
+> **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
 >
 > **给谁看**：想读稿子的人、想核材料的人、想指出我哪里错了的人。
 >
+> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,133 words, 53,677 bytes in this repository's sanitised copy). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in Appendix §III what would count as refuting it.
+>
 > **一句话**：**已发布版看 `git tag`，当前工作版看文件名与指纹；指纹看 `manuscript/PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
 >
-> **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
+> **To check a version**: for a released version, `git tag` gives the version number; for the current working version, the filename does. `manuscript/PAPER-SHA256.txt` gives the hash — if they agree, you are holding that exact text.
 >
 > **版本怎么管**：用 git 管版本。**每一版改了什么，看 [`manuscript/CHANGELOG.md`](manuscript/CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
 >
-> **项目起点**：**2026-12-05**——首个公开版本 `v0.4.5`；此前的稿子只作为版本谱系中的早期草稿，不作为这个公开项目的起点。
-
+> **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
+>
 > **Project start**: **2026-12-05** — the first public version, `v0.4.5`; earlier drafts are part of the lineage only, not the start of this public project.
+>
+> **项目起点**：**2026-12-05**——首个公开版本 `v0.4.5`；此前的稿子只作为版本谱系中的早期草稿，不作为这个公开项目的起点。
 
 ## 三十秒上手
 
