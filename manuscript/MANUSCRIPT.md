@@ -20,16 +20,18 @@ The current manuscript is:
 - **Fingerprint**: [`PAPER-SHA256.txt`](PAPER-SHA256.txt) — `36146d922ffc1f2f24e4b03471fc747848f28237534ac6b2af0ed12c5bb0707a`; 53,677 bytes
 - **Tag**: `v0.5.4` (local tag; not yet pushed)
 - **Canonical format**: Markdown
-- **Projection**: PDF; see [`docs/BUILD.md`(../docs/BUILD.md)
+- **PDF projection**: [`02-三轴必要性_稿子-v0.5.4.pdf`](02-三轴必要性_稿子-v0.5.4.pdf)
+- **Projection**: PDF; see [`docs/BUILD.md`](../docs/BUILD.md)
 
 ## What to read
 
 | You want to | Go to |
 | :-- | :-- |
 | Read the current text | [`02-三轴必要性_稿子-v0.5.4.md`](02-三轴必要性_稿子-v0.5.4.md) |
+| Read the PDF projection | [`02-三轴必要性_稿子-v0.5.4.pdf`](02-三轴必要性_稿子-v0.5.4.pdf) |
 | Check that you hold this exact version | [`PAPER-SHA256.txt`](PAPER-SHA256.txt) |
-| Understand the PDF, not the text | [`docs/BUILD.md`(../docs/BUILD.md) |
+| Understand the PDF, not the text | [`docs/BUILD.md`](../docs/BUILD.md) |
 | See older versions | [`archive/`](../archive/) and [`archive/LINEAGE-CN.md`](../archive/LINEAGE-CN.md) |
-| Challenge the refutation condition | [`docs/FEEDBACK.md`(../docs/FEEDBACK.md) |
+| Challenge the refutation condition | [`docs/FEEDBACK.md`](../docs/FEEDBACK.md) |
 
 **Do not copy the manuscript into this file.** A second copy would become a second source of truth; the entry stays a pointer.

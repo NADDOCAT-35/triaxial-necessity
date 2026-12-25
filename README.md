@@ -57,6 +57,7 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 | 你想…… | 去 |
 | :-- | :-- |
 | **读现在的稿子** | `manuscript/02-三轴必要性_稿子-v0.5.4.md` |
+| 看当前稿的 PDF 投影 | [`manuscript/02-三轴必要性_稿子-v0.5.4.pdf`](manuscript/02-三轴必要性_稿子-v0.5.4.pdf) |
 | **稳定入口（不复制正文）** | [`manuscript/MANUSCRIPT.md`](manuscript/MANUSCRIPT.md) |
 | 读某一版旧稿 | 看 [`archive/`](archive/)——九个转折点版本（首版＋已闭合系列的末版；v0.5.3 已撤档）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
 | 看某一版改了什么 | [`manuscript/CHANGELOG.md`](manuscript/CHANGELOG.md) |
@@ -94,6 +95,7 @@ git cat-file blob HEAD:manuscript/02-三轴必要性_稿子-v0.5.4.md | sha256su
 ```
 manuscript/
   02-三轴必要性_稿子-v0.5.4.md   正文（当前版，英文）
+  02-三轴必要性_稿子-v0.5.4.pdf  当前版的 PDF 投影
   PAPER-SHA256.txt              当前版的指纹
   MANUSCRIPT.md                当前稿稳定入口（指针，不复制正文）
   CHANGELOG.md                 发布版与工作版改了什么（英文）

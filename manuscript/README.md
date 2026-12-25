@@ -13,6 +13,7 @@ note: Folder index for the current manuscript and its fingerprint; the stable en
 # Manuscript folder
 
 - Current text: [`02-三轴必要性_稿子-v0.5.4.md`](02-三轴必要性_稿子-v0.5.4.md)
+- PDF projection: [`02-三轴必要性_稿子-v0.5.4.pdf`](02-三轴必要性_稿子-v0.5.4.pdf)
 - Fingerprint: [`PAPER-SHA256.txt`](PAPER-SHA256.txt)
 - Version history: [`CHANGELOG.md`](CHANGELOG.md)
 - Stable repository entry: [`MANUSCRIPT.md`](MANUSCRIPT.md)
