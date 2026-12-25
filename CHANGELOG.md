@@ -28,9 +28,9 @@ Manuscript file: `02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repos
 - Executed `修改建议-v0.5.3` (13 items, including two literature errors): restored the cited proposition, tightened repetition and cross-references, and fixed the remaining literature entries.
 - No argumentative turn: this version is a small correction round on top of v0.5.3.
 
-## [v0.5.3] — 2026-12-24 · archived (no tag)
+## [v0.5.3] — 2026-12-24 · not archived (no tag)
 
-Manuscript file: [`archive/v0.5.3.md`](archive/v0.5.3.md) · 53,675 B · 8,121 words
+Manuscript file: `v0.5.3` was removed from `archive/` under the v0.5 first/last retention; 53,675 B · 8,121 words
 
 ### Changed
 
@@ -89,7 +89,7 @@ Fixed in v0.4.6; the historical snapshot was cleaned as well.
 
 ## Earlier versions
 
-`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.3` are **not** tagged; `v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged. Ten versions — the first and last of each minor series, excluding the current v0.5.4 — are kept as
+`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.3` are **not** tagged; `v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged. Nine versions — the first and last of each closed minor series; for the still-open v0.5, only the opening v0.5.1 is in `archive/`, while v0.5.4 is current at root and v0.5.3 was removed — are kept as
 plain files under [`archive/`](archive/); the remaining ones are documented, version by version, in
 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md).
 

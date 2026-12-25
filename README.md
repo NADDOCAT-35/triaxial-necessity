@@ -28,7 +28,7 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 > - §一条硬规矩（B1）—— 这一节回答：一条硬规矩
 > - §许可与引用（C3）—— 这一节回答：许可与引用
 
-> **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, ten turning-point drafts, a CHANGELOG, and the revision workflow.
+> **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, nine turning-point drafts, a CHANGELOG, and the revision workflow.
 > **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
 > **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,133 words, 53,677 bytes in this repository's sanitised copy). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in Appendix §III what would count as refuting it.
 > **To check a version**: for a released version, `git tag` gives the version number; for the current working version, the filename does. `PAPER-SHA256.txt` gives the hash — if they agree, you are holding that exact text.
@@ -52,7 +52,7 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 | 你想…… | 去 |
 | :-- | :-- |
 | **读现在的稿子** | `02-三轴必要性_稿子-v0.5.4.md` |
-| 读某一版旧稿 | 看 [`archive/`](archive/)——十个转折点版本（每个小系列首尾，不是全量）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
+| 读某一版旧稿 | 看 [`archive/`](archive/)——九个转折点版本（首版＋已闭合系列的末版；v0.5.3 已撤档）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
 | 看某一版改了什么 | [`CHANGELOG.md`](CHANGELOG.md) |
 | **确认你引的这版和我这版相同** | `PAPER-SHA256.txt`（sha256 ＋ 字节数） |
 | 知道我是怎么改的 | `SOP/论文改稿工艺.md`（九道工序，每道五段） |
@@ -89,7 +89,7 @@ PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
 CHANGELOG.md                  发布版与工作版改了什么（英文）
-archive/                      十个转折点版本（每个小系列首尾）＋ 英文索引 ＋ 中文全谱
+archive/                      九个转折点版本（首版＋已闭合系列末版）＋ 英文索引 ＋ 中文全谱
 SOP/                          改稿工艺（九道工序 ＋ 一个子工序；中文）
 ```
 
