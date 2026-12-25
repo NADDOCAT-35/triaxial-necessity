@@ -1,9 +1,9 @@
 ---
-title: "版本谱系（Version Lineage，中文）"
 repo: "triaxial-necessity"
 language: "zh"
 updated: 2026-12-25
 ---
+# 版本谱系（Version Lineage，中文）
 
 > **基本背景**
 > - **一句话**：这是一份 36 版的逐版记录，回答「每一版改了什么、依据是哪一轮意见」。

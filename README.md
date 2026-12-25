@@ -1,5 +1,4 @@
 ---
-title: "The Necessity of the Triaxial Framework · 论文仓库"
 repo: "triaxial-necessity"
 remote: "https://github.com/NADDOCAT-35/triaxial-necessity"
 license: "CC BY 4.0"
@@ -7,6 +6,7 @@ language: "en"
 updated: 2026-12-25
 note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看文件名与指纹
 ---
+# The Necessity of the Triaxial Framework · 论文仓库
 
 ## 仓库说明
 

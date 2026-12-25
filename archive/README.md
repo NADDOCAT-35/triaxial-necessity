@@ -1,9 +1,9 @@
 ---
-title: "Archive — turning-point versions"
 repo: "triaxial-necessity"
 language: "en"
 updated: 2026-12-25
 ---
+# Archive — turning-point versions
 
 **Ten versions, not thirty-six.** This folder keeps the first version, and the last version before the
 current working version, of each minor series (`v0.1`–`v0.5`). The current `v0.5.4` lives in the repository root;

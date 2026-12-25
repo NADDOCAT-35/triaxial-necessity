@@ -1,9 +1,9 @@
 ---
-title: "SOP/ · 工艺文件（发布副本）"
 repo: "triaxial-necessity"
 language: "zh"
 updated: 2026-12-25
 ---
+# SOP/ · 工艺文件（发布副本）
 
 > **English**: three files — `论文改稿工艺.md` (the workflow itself), `README.md` (this file: what is here, and why
 > it is a copy), `SHA256.txt` (hash of the workflow file).
@@ -61,5 +61,5 @@ updated: 2026-12-25
 ## 引用
 
 ```
-论文改稿工艺（v2026-12-01），知识库 SOP，sha256 847b34dbbd44…
+论文改稿工艺（v2026-12-01），知识库 SOP，sha256 7bac5d8a4665c6374c33ada49b590ff11c8b0eabd26efa85877f49bee28a7f1b…
 ```

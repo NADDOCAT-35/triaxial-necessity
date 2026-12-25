@@ -1,9 +1,9 @@
 ---
-title: "Changelog"
 repo: "triaxial-necessity"
 language: "en"
 updated: 2026-12-25
 ---
+# Changelog
 
 All notable changes to **The Triaxial Framework** manuscript are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/); version numbers track the
