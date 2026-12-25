@@ -1,4 +1,9 @@
-# Changelog
+---
+title: "Changelog"
+repo: "triaxial-necessity"
+language: "en"
+updated: 2026-12-25
+---
 
 All notable changes to **The Triaxial Framework** manuscript are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/); version numbers track the
@@ -9,14 +14,50 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 | | |
 | :-- | :-- |
 | Released versions (git tags) | **`v0.4.5`, `v0.4.6`** |
-| GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged and archived, but has no Release page) |
-| Eight turning-point versions | plain files in [`archive/`](archive/) — **not tagged, not released** |
-| Full 32-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
+| GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged, but is not in the current archive and has no Release page) |
+| Ten turning-point versions | plain files in [`archive/`](archive/) — **not tagged, not released** (current v0.5.4 stays in the repository root) |
+| Full 36-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
 | Which version you hold | `git tag`, cross-checked against `PAPER-SHA256.txt` |
 
-## [v0.4.6] — 2026-12-06 · tag `v0.4.6` · current
+## [v0.5.4] — 2026-12-24 · current working version (no tag yet)
 
-Manuscript file: `02-三轴必要性_稿子-v0.4.6.md` · 57,524 B · sha256 `03208a2b…`
+Manuscript file: `02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
+
+### Changed
+
+- Executed `修改建议-v0.5.3` (13 items, including two literature errors): restored the cited proposition, tightened repetition and cross-references, and fixed the remaining literature entries.
+- No argumentative turn: this version is a small correction round on top of v0.5.3.
+
+## [v0.5.3] — 2026-12-24 · archived (no tag)
+
+Manuscript file: [`archive/v0.5.3.md`](archive/v0.5.3.md) · 53,675 B · 8,121 words
+
+### Changed
+
+- Executed `修改建议-v0.5.2` (15 items): three posture edits, six light-repetition edits, four editorial items, and two paragraph merges.
+- No argumentative turn; this is the last archived version before the current v0.5.4.
+
+## [v0.5.2] — 2026-12-24 · working version (not archived, no tag)
+
+Manuscript file: not shipped in this repository; see `archive/LINEAGE-CN.md`.
+
+### Changed
+
+- Executed `修改建议-v0.5.1` (8 items): tightened §5, §4.1 and §2; added the §1.2 and §6.3 bridges; reduced the manuscript to roughly 8,300 words.
+- No argumentative turn.
+
+## [v0.5.1] — 2026-12-23 · archived (no tag)
+
+Manuscript file: [`archive/v0.5.1.md`](archive/v0.5.1.md) · 57,935 B · 8,816 words
+
+### Changed
+
+- Executed the first v0.5 round from `修改建议-v0.4.6`: Abstract and §1.1 opening, §1.2 C2, §4.2 B1, §6.3 item 6 and C3 A4.
+- B5 was deferred; the D3 bridge was left for v0.5.2. §2, §3 and §5 were not changed.
+
+## [v0.4.6] — 2026-12-06 · tag `v0.4.6` · archived
+
+Manuscript file: [`archive/v0.4.6.md`](archive/v0.4.6.md) · 57,524 B · sha256 `03208a2b…`
 
 ### Changed
 
@@ -34,7 +75,7 @@ Manuscript file: `02-三轴必要性_稿子-v0.4.6.md` · 57,524 B · sha256 `03
 
 ## [v0.4.5] — 2026-12-05 · tag `v0.4.5` · first public version (no separate Release)
 
-Manuscript file: [`archive/v0.4.5.md`](archive/v0.4.5.md) · 57,929 B
+Manuscript file: [`v0.4.5` tag](https://github.com/NADDOCAT-35/triaxial-necessity/tree/v0.4.5) · 57,929 B (not in the current archive)
 
 ### Changed
 
@@ -48,11 +89,10 @@ Fixed in v0.4.6; the historical snapshot was cleaned as well.
 
 ## Earlier versions
 
-`v0.1.1` … `v0.4.4` are **not** tagged. Eight versions that changed the argument or its structure are kept as
+`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.4` are **not** tagged; `v0.4.5` and `v0.4.6` are tagged. Ten versions — the first and last of each minor series, excluding the current v0.5.4 — are kept as
 plain files under [`archive/`](archive/); the remaining ones are documented, version by version, in
 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md).
 
 **Why the full lineage is published at all**: the paper argues that the framework is a structure arrived at by
 revision. The revision record is therefore part of the evidence, not an appendix of apology. It is kept in
 Chinese as the author's working record; the English summary above covers what changes between releases.
-

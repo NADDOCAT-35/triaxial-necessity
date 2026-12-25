@@ -1,11 +1,16 @@
+---
+title: "SOP/ · 工艺文件（发布副本）"
+repo: "triaxial-necessity"
+language: "zh"
+updated: 2026-12-25
+---
+
 > **English**: three files — `论文改稿工艺.md` (the workflow itself), `README.md` (this file: what is here, and why
 > it is a copy), `SHA256.txt` (hash of the workflow file).
 > **The workflow is not the paper**: it records how the text was revised, not what the text argues.
 > **In short**: this folder holds the revision workflow that produced the manuscript — in Chinese, because it is the
-> author's working language. Referenced internals (`台账`, `建议档`, `02-三轴必要性_*`) live in the author's private
+> author's working language. Referenced internals (`台账`, `建议档`, team-private records) live in the author's private
 > vault and are not included here. For what changed between manuscript versions, read [`../CHANGELOG.md`](../CHANGELOG.md).
-
-# `SOP/` · 工艺文件（发布副本）
 
 > **这是什么**：一篇长论文从草稿到可放行，中间必过的九道工序 ＋ 一个子工序。
 >
@@ -17,7 +22,7 @@
 
 | | 位置 |
 | :-- | :-- |
-| **正本** | 作者的知识库（`<private-vault>/02_知识/文档与写作/文字与文风/论文改稿工艺.md`） |
+| **正本** | 作者的私有知识库（不随本仓发布） |
 | **本目录** | 发布副本；改动不会进入正本 |
 
 **读者只需要知道两件事**：眼前这份是**副本**（不是唯一正本）；它的**指纹**在同目录 `SHA256.txt`，用它确认你读的是哪一版。
@@ -56,5 +61,5 @@
 ## 引用
 
 ```
-论文改稿工艺（v2026-12-01），知识库 SOP，sha256 25bc4228f6b1…
+论文改稿工艺（v2026-12-01），知识库 SOP，sha256 847b34dbbd44…
 ```

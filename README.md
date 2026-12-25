@@ -1,15 +1,43 @@
-# The Necessity of the Triaxial Framework · 论文仓库
+---
+title: "The Necessity of the Triaxial Framework · 论文仓库"
+repo: "triaxial-necessity"
+remote: "https://github.com/NADDOCAT-35/triaxial-necessity"
+license: "CC BY 4.0"
+language: "en"
+updated: 2026-12-25
+note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看文件名与指纹
+---
 
-> **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, eight turning-point drafts, a CHANGELOG, and the revision workflow.
+## 仓库说明
+
+> **基本背景**
+> - **一句话**：**已发布版看 `git tag`，当前工作版看文件名与指纹；指纹看 `PAPER-SHA256.txt`——两者一对，才知道引的是哪一版。**
+> - **这是什么**：论文仓库的对外入口——正文、可核材料、版本指纹与改稿工艺。
+> - **给谁看**：想读稿、核材料、指出错误，或引用这篇论文的人。
+> - **材料口径**：README 入口，不是证据；事实源在正文或子夹。
+>
+> **附件（META）**：
+> - —
+>
+> **各节**：
+> - §仓库说明（A2）—— 这一节回答：仓库说明
+> - §三十秒上手（A2）—— 这一节回答：三十秒上手
+> - §版本与指纹的关系（A1）—— 这一节回答：版本与指纹的关系
+> - §里面有什么（B2）—— 这一节回答：里面有什么
+> - §一件"有但不公开"的事（C3）—— 这一节回答：一件"有但不公开"的事
+> - §一条硬规矩（B1）—— 这一节回答：一条硬规矩
+> - §许可与引用（C3）—— 这一节回答：许可与引用
+
+> **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, ten turning-point drafts, a CHANGELOG, and the revision workflow.
 > **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
-> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,521 words, 57,524 bytes). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in §5.4 what would count as refuting it.
-> **To check a version**: `git tag` gives the version number, `PAPER-SHA256.txt` gives the hash of that version — if they agree, you are holding that exact text.
+> **Its three axes are Form, Content and Narrative** — defined in §1.2 of the manuscript (8,133 words, 53,677 bytes in this repository's sanitised copy). **On the name**: the repository is named for the topic, not for the conclusion — since v0.4.1 the paper no longer argues that exactly three axes can be proved; it argues that **a failure in any one axis is distinguishable from a failure in the others**, and states in Appendix §III what would count as refuting it.
+> **To check a version**: for a released version, `git tag` gives the version number; for the current working version, the filename does. `PAPER-SHA256.txt` gives the hash — if they agree, you are holding that exact text.
 
 > **这是什么**：一篇论文（《The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition》）的**正文 ＋ 可核材料**。
 >
 > **给谁看**：想读稿子的人、想核材料的人、想指出我哪里错了的人。
 >
-> **一句话**：**版本看 `git tag`，指纹看 `PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
+> **一句话**：**已发布版看 `git tag`，当前工作版看文件名与指纹；指纹看 `PAPER-SHA256.txt`——两者一对，就知道你引的是哪一版。**
 >
 > **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
 >
@@ -19,8 +47,8 @@
 
 | 你想…… | 去 |
 | :-- | :-- |
-| **读现在的稿子** | `02-三轴必要性_稿子-v0.4.6.md` |
-| 读某一版旧稿 | 看 [`archive/`](archive/)——八个转折点版本（不是全量）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
+| **读现在的稿子** | `02-三轴必要性_稿子-v0.5.4.md` |
+| 读某一版旧稿 | 看 [`archive/`](archive/)——十个转折点版本（每个小系列首尾，不是全量）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
 | 看某一版改了什么 | [`CHANGELOG.md`](CHANGELOG.md) |
 | **确认你引的这版和我这版相同** | `PAPER-SHA256.txt`（sha256 ＋ 字节数） |
 | 知道我是怎么改的 | `SOP/论文改稿工艺.md`（九道工序，每道五段） |
@@ -28,22 +56,23 @@
 
 ## 版本与指纹的关系
 
-**一道版本 ＝ 一个 git tag ＋ 一行指纹**：
+**已发布版本 ＝ 一个 git tag ＋ 一行指纹；当前工作版 ＝ 文件名 ＋ 一行指纹**：
 
 ```
-tag v0.4.6         ← 版本号
+tag v0.4.6         ← 已发布版本号（历史）
+v0.5.4             ← 当前工作版（尚无 tag）
 PAPER-SHA256.txt   ← 该版正文的 sha256 与字节数
 ```
 
-**判据**：`git checkout v0.4.6` 之后算 sha256，**必须与 `PAPER-SHA256.txt` 一致**。不一致＝你手上那版不是这一版。
+**判据**：对已发布版，`git checkout v0.4.6` 之后算 sha256，**必须与 `PAPER-SHA256.txt` 一致**；对当前工作版，用 `02-三轴必要性_稿子-v0.5.4.md` 与 `PAPER-SHA256.txt` 对。不一致＝你手上那版不是这一版。
 
 ```powershell
 # 校验工作区文件（Windows）
-(Get-FileHash "02-三轴必要性_稿子-v0.4.6.md" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "02-三轴必要性_稿子-v0.5.4.md" -Algorithm SHA256).Hash.ToLower()
 ```
 ```bash
 # 校验仓库里的 blob（跨平台，最可靠）
-git cat-file blob v0.4.6:02-三轴必要性_稿子-v0.4.6.md | sha256sum
+git cat-file blob HEAD:02-三轴必要性_稿子-v0.5.4.md | sha256sum
 ```
 
 **一个坑（2026-12-05 踩过）**：**别用 PowerShell 的 `>` 重定向取 blob 再算哈希**——它会改换行/加 BOM，算出来的哈希与记录不符，看着像"文档坏了"，其实是**校验工具坏了**。要重定向就用 `cmd /c "git cat-file blob ... > 文件"`，或者直接用上面的管道版。
@@ -51,12 +80,12 @@ git cat-file blob v0.4.6:02-三轴必要性_稿子-v0.4.6.md | sha256sum
 ## 里面有什么
 
 ```
-02-三轴必要性_稿子-v0.4.6.md   正文（当前版，英文）
+02-三轴必要性_稿子-v0.5.4.md   正文（当前版，英文）
 PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
-CHANGELOG.md                  两个发布版改了什么（英文）
-archive/                      八个转折点版本 ＋ 英文索引 ＋ 中文全谱
+CHANGELOG.md                  发布版与工作版改了什么（英文）
+archive/                      十个转折点版本（每个小系列首尾）＋ 英文索引 ＋ 中文全谱
 SOP/                          改稿工艺（九道工序 ＋ 一个子工序；中文）
 ```
 
@@ -76,7 +105,7 @@ SOP/                          改稿工艺（九道工序 ＋ 一个子工序；
 
 **CC BY 4.0**（[全文](LICENSE) ｜ [人话版](https://creativecommons.org/licenses/by/4.0/deed.zh)）：可转载、改编、商用，**须署名，并标明你改过什么**。
 
-**适用范围**：本仓库内由作者撰写的全部文本——论文稿各版本、改稿工艺、审计与说明文档。
+**适用范围**：本仓库内由作者撰写的全部文本——论文稿各版本、改稿工艺与说明文档。
 
 **不在本许可内**：文内引用的第三方文献原文（权利属各自权利人）；两个「无文献论证版」试读稿不在此仓。
 

@@ -1,18 +1,20 @@
 cff-version: 1.2.0
-message: "引用请注明版本号（git tag）与 `PAPER-SHA256.txt` 里的指纹；不同版本结论可能不同。"
+message: "引用请注明版本号（已发布版看 git tag，工作版看文件名）与 `PAPER-SHA256.txt` 里的指纹；不同版本结论可能不同。"
 title: "The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition"
-version: "0.4.6"
-date-released: "2026-12-06"
+version: "0.5.4"
+date-released: "2026-12-25"
 license: CC-BY-4.0
 repository-code: "https://github.com/NADDOCAT-35/triaxial-necessity"
 type: article
 abstract: >-
-  A transcendental account of the three axes — Form, Content, and Narrative —
-  that any graspable being necessarily exhibits. The argument asks not what is
-  found in experience but what must be the case for anything to be grasped at
-  all. This repository holds the manuscript, its version history (see tags), the
-  revision process specification, and the fingerprint that lets a reader verify
-  which version they are citing.
+  This paper proposes the Triaxial Framework, which decomposes what can be
+  grasped by consciousness into three dimensions: Form, Content, and Narrative.
+  It argues that a failure in any one axis is distinguishable from a failure in
+  the others, and states what would show the framework to be wrong. The
+  cognitive-science findings are offered as convergence, not verification. This
+  repository holds the manuscript, its version history, the revision process
+  specification, and the fingerprint that lets a reader verify which version
+  they are citing.
 authors:
   - given-names: "Bryliant"
     family-names: "Exerrence"
