@@ -59,7 +59,7 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 | 看 `.md` 与 PDF 的关系 | [`BUILD.md`](BUILD.md) |
 | **挑战“什么会推翻它”** | [`FEEDBACK.md`](FEEDBACK.md) |
 | 知道我是怎么改的 | `SOP/论文改稿工艺.md`（九道工序，每道五段） |
-| 引用 | `CITATION.cff`（版本、日期、许可、作者） |
+| 引用 | [`citation.bib`](citation.bib)（BibTeX）或 `CITATION.cff`（版本、日期、许可、作者） |
 
 ## 版本与指纹的关系
 
@@ -93,6 +93,7 @@ BUILD.md                      `.md` 正本与 PDF 投影的构建边界
 FEEDBACK.md                   可公开挑战的失败/推翻清单
 PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
+citation.bib                  BibTeX 引用；DOI 先空，等 Zenodo
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
 CHANGELOG.md                  发布版与工作版改了什么（英文）
 archive/                      九个转折点版本（首版＋已闭合系列末版）＋ 英文索引 ＋ 中文全谱
