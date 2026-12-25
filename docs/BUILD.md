@@ -16,8 +16,8 @@ note: The Markdown manuscript is the source of truth; LaTeX and PDF are projecti
 
 The canonical text is the Markdown manuscript in the repository root:
 
-- [`02-三轴必要性_稿子-v0.5.4.md`](02-三轴必要性_稿子-v0.5.4.md) — current version, English;
-- [`PAPER-SHA256.txt`](PAPER-SHA256.txt) — its fingerprint: `36146d922ffc1f2f24e4b03471fc747848f28237534ac6b2af0ed12c5bb0707a`, 53,677 bytes.
+- [`02-三轴必要性_稿子-v0.5.4.md`](../02-三轴必要性_稿子-v0.5.4.md) — current version, English;
+- [`PAPER-SHA256.txt`](../PAPER-SHA256.txt) — its fingerprint: `36146d922ffc1f2f24e4b03471fc747848f28237534ac6b2af0ed12c5bb0707a`, 53,677 bytes.
 
 **If the Markdown and a PDF disagree, the Markdown wins.** Do not edit the Markdown from a PDF; fix the projection and rebuild.
 
@@ -54,6 +54,6 @@ The `sn-jnl` + `ctex` failure is a known boundary: Chinese versions use `ctexart
 
 ## Related
 
-- [`MANUSCRIPT.md`](MANUSCRIPT.md) — stable entry to the current manuscript;
-- [`CHANGELOG.md`](CHANGELOG.md) — what changed between manuscript versions;
-- [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) — full version lineage.
+- [`MANUSCRIPT.md`](../MANUSCRIPT.md) — stable entry to the current manuscript;
+- [`CHANGELOG.md`](../CHANGELOG.md) — what changed between manuscript versions;
+- [`archive/LINEAGE-CN.md`](../archive/LINEAGE-CN.md) — full version lineage.

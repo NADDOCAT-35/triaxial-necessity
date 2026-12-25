@@ -56,8 +56,8 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 | 读某一版旧稿 | 看 [`archive/`](archive/)——九个转折点版本（首版＋已闭合系列的末版；v0.5.3 已撤档）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
 | 看某一版改了什么 | [`CHANGELOG.md`](CHANGELOG.md) |
 | **确认你引的这版和我这版相同** | `PAPER-SHA256.txt`（sha256 ＋ 字节数） |
-| 看 `.md` 与 PDF 的关系 | [`BUILD.md`](BUILD.md) |
-| **挑战“什么会推翻它”** | [`FEEDBACK.md`](FEEDBACK.md) |
+| 看 `.md` 与 PDF 的关系 | [`docs/BUILD.md`](docs/BUILD.md) |
+| **挑战“什么会推翻它”** | [`docs/FEEDBACK.md`](docs/FEEDBACK.md) |
 | 知道我是怎么改的 | `SOP/论文改稿工艺.md`（九道工序，每道五段） |
 | 引用 | [`citation.bib`](citation.bib)（BibTeX）或 `CITATION.cff`（版本、日期、许可、作者） |
 
@@ -89,8 +89,7 @@ git cat-file blob HEAD:02-三轴必要性_稿子-v0.5.4.md | sha256sum
 ```
 02-三轴必要性_稿子-v0.5.4.md   正文（当前版，英文）
 MANUSCRIPT.md                 当前稿稳定入口（指针，不复制正文）
-BUILD.md                      `.md` 正本与 PDF 投影的构建边界
-FEEDBACK.md                   可公开挑战的失败/推翻清单
+docs/                         BUILD.md（构建边界）／FEEDBACK.md（可挑战清单）
 PAPER-SHA256.txt              当前版的指纹
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 citation.bib                  BibTeX 引用；DOI 先空，等 Zenodo
