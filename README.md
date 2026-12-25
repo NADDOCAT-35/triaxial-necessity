@@ -6,10 +6,6 @@ language: "en"
 updated: 2026-12-25
 note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看文件名与指纹
 ---
-# The Necessity of the Triaxial Framework · 论文仓库
-
-## 仓库说明
-
 > **基本背景**
 > - **一句话**：**已发布版看 `git tag`，当前工作版看文件名与指纹；指纹看 `manuscript/PAPER-SHA256.txt`——两者一对，才知道引的是哪一版。**
 > - **这是什么**：论文仓库的对外入口——正文、可核材料、版本指纹与改稿工艺。
@@ -27,6 +23,10 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 > - §一件"有但不公开"的事（C3）—— 这一节回答：一件"有但不公开"的事
 > - §一条硬规矩（B1）—— 这一节回答：一条硬规矩
 > - §许可与引用（C3）—— 这一节回答：许可与引用
+
+# The Necessity of the Triaxial Framework · 论文仓库
+
+## 仓库说明
 
 > **English**: one paper — *The Triaxial Framework: Form, Content, and Narrative as the Structure of Cognition* — plus everything that makes its history checkable: the manuscript, a fingerprint per version, nine turning-point drafts, a CHANGELOG, and the revision workflow.
 > **The manuscript is in English.** The file names, the CHANGELOG-adjacent notes and the workflow are in Chinese; each file says so at the top.
