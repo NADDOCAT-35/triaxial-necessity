@@ -46,7 +46,7 @@ Under that criterion the following are deliberately **not** shipped:
 ## Where the full record is
 
 - **Per-version notes for all 36 versions** (what changed, on what basis): [`LINEAGE-CN.md`](LINEAGE-CN.md) (Chinese)
-- **Release-level summary in English**: [`../CHANGELOG.md`](../CHANGELOG.md)
+- **Release-level summary in English**: [`../manuscript/CHANGELOG.md`](../manuscript/CHANGELOG.md)
 - **Which version you hold**: for released versions, `git tag` (`v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged; **only `v0.4.6` has a GitHub Release**); for the current version, the filename; cross-check against `PAPER-SHA256.txt`
 
 **Nothing in this folder is an independently tagged release**: archive files are not separate tag objects; `v0.4.6` corresponds to the existing tag and GitHub Release, while the others are untagged. None of these files is covered by `PAPER-SHA256.txt`.

@@ -41,7 +41,7 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 >
 > **仓库**：`github.com/NADDOCAT-35/triaxial-necessity`（**一仓一篇**：这个仓只装 `02` 这一篇；`02` 是工作库里的项目序号，没有公开含义）
 >
-> **版本怎么管**：用 git 管版本。**每一版改了什么，看 [`CHANGELOG.md`](CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
+> **版本怎么管**：用 git 管版本。**每一版改了什么，看 [`manuscript/CHANGELOG.md`](manuscript/CHANGELOG.md)（English）；完整版本谱系与逐版依据见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md)（中文）。**
 >
 > **项目起点**：**2026-12-05**——首个公开版本 `v0.4.5`；此前的稿子只作为版本谱系中的早期草稿，不作为这个公开项目的起点。
 
@@ -52,9 +52,9 @@ note: 论文仓库的对外入口；已发布版看 git tag，当前工作版看
 | 你想…… | 去 |
 | :-- | :-- |
 | **读现在的稿子** | `manuscript/02-三轴必要性_稿子-v0.5.4.md` |
-| **稳定入口（不复制正文）** | [`MANUSCRIPT.md`](MANUSCRIPT.md) |
+| **稳定入口（不复制正文）** | [`manuscript/MANUSCRIPT.md`](manuscript/MANUSCRIPT.md) |
 | 读某一版旧稿 | 看 [`archive/`](archive/)——九个转折点版本（首版＋已闭合系列的末版；v0.5.3 已撤档）；全谱见 [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) |
-| 看某一版改了什么 | [`CHANGELOG.md`](CHANGELOG.md) |
+| 看某一版改了什么 | [`manuscript/CHANGELOG.md`](manuscript/CHANGELOG.md) |
 | **确认你引的这版和我这版相同** | `manuscript/PAPER-SHA256.txt`（sha256 ＋ 字节数） |
 | 看 `.md` 与 PDF 的关系 | [`docs/BUILD.md`](docs/BUILD.md) |
 | **挑战“什么会推翻它”** | [`docs/FEEDBACK.md`](docs/FEEDBACK.md) |
@@ -90,12 +90,12 @@ git cat-file blob HEAD:manuscript/02-三轴必要性_稿子-v0.5.4.md | sha256su
 manuscript/
   02-三轴必要性_稿子-v0.5.4.md   正文（当前版，英文）
   PAPER-SHA256.txt              当前版的指纹
-MANUSCRIPT.md                 当前稿稳定入口（指针，不复制正文）
+  MANUSCRIPT.md                当前稿稳定入口（指针，不复制正文）
+  CHANGELOG.md                 发布版与工作版改了什么（英文）
 docs/                         BUILD.md（构建边界）／FEEDBACK.md（可挑战清单）
 CITATION.cff                  引用元数据（版本／日期／许可／作者）
 citation.bib                  BibTeX 引用；DOI 先空，等 Zenodo
 LICENSE                       CC BY 4.0（适用范围见文件内说明）
-CHANGELOG.md                  发布版与工作版改了什么（英文）
 archive/                      九个转折点版本（首版＋已闭合系列末版）＋ 英文索引 ＋ 中文全谱
 SOP/                          改稿工艺（九道工序 ＋ 一个子工序；中文）
 ```

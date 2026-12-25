@@ -15,13 +15,13 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 | :-- | :-- |
 | Released versions (git tags) | **`v0.4.5`, `v0.4.6`, `v0.5.4`** |
 | GitHub Releases | **one — `v0.4.6`** (v0.4.5 is tagged, but is not in the current archive and has no Release page) |
-| Nine turning-point versions | plain files in [`archive/`](archive/) — **eight are not tagged; `v0.4.6` also has a tag and GitHub Release** (current v0.5.4 stays in the repository root) |
-| Full 36-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md) (Chinese) |
+| Nine turning-point versions | plain files in [`archive/`](../archive/) — **eight are not tagged; `v0.4.6` also has a tag and GitHub Release** (current v0.5.4 stays under `manuscript/`) |
+| Full 36-version lineage, per-version notes | [`archive/LINEAGE-CN.md`](../archive/LINEAGE-CN.md) (Chinese) |
 | Which version you hold | `git tag`, cross-checked against `PAPER-SHA256.txt` |
 
 ## [v0.5.4] — 2026-12-25 · current version (tagged)
 
-Manuscript file: `manuscript/02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
+Manuscript file: `02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
 
 ### Changed
 
@@ -48,7 +48,7 @@ Manuscript file: not shipped in this repository; see `archive/LINEAGE-CN.md`.
 
 ## [v0.5.1] — 2026-12-23 · archived (no tag)
 
-Manuscript file: [`archive/v0.5.1.md`](archive/v0.5.1.md) · 57,935 B · 8,816 words
+Manuscript file: [`archive/v0.5.1.md`](../archive/v0.5.1.md) · 57,935 B · 8,816 words
 
 ### Changed
 
@@ -57,7 +57,7 @@ Manuscript file: [`archive/v0.5.1.md`](archive/v0.5.1.md) · 57,935 B · 8,816 w
 
 ## [v0.4.6] — 2026-12-06 · tag `v0.4.6` · archived
 
-Manuscript file: [`archive/v0.4.6.md`](archive/v0.4.6.md) · 57,524 B · sha256 `03208a2b…`
+Manuscript file: [`archive/v0.4.6.md`](../archive/v0.4.6.md) · 57,524 B · sha256 `03208a2b…`
 
 ### Changed
 
@@ -89,9 +89,9 @@ Fixed in v0.4.6; the historical snapshot was cleaned as well.
 
 ## Earlier versions
 
-`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.3` are **not** tagged; `v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged. Nine versions — the first and last of each closed minor series; for the still-open v0.5, only the opening v0.5.1 is in `archive/`, while v0.5.4 is current at root and v0.5.3 was removed — are kept as
-plain files under [`archive/`](archive/); the remaining ones are documented, version by version, in
-[`archive/LINEAGE-CN.md`](archive/LINEAGE-CN.md).
+`v0.1.1` … `v0.4.4` and `v0.5.1` … `v0.5.3` are **not** tagged; `v0.4.5`, `v0.4.6`, and `v0.5.4` are tagged. Nine versions — the first and last of each closed minor series; for the still-open v0.5, only the opening v0.5.1 is in `archive/`, while v0.5.4 is current under `manuscript/` and v0.5.3 was removed — are kept as
+plain files under [`archive/`](../archive/); the remaining ones are documented, version by version, in
+[`archive/LINEAGE-CN.md`](../archive/LINEAGE-CN.md).
 
 **Why the full lineage is published at all**: the paper argues that the framework is a structure arrived at by
 revision. The revision record is therefore part of the evidence, not an appendix of apology. It is kept in

@@ -10,7 +10,7 @@ updated: 2026-12-25
 > **The workflow is not the paper**: it records how the text was revised, not what the text argues.
 > **In short**: this folder holds the revision workflow that produced the manuscript — in Chinese, because it is the
 > author's working language. Referenced internals (`台账`, `建议档`, team-private records) live in the author's private
-> vault and are not included here. For what changed between manuscript versions, read [`../CHANGELOG.md`](../CHANGELOG.md).
+> vault and are not included here. For what changed between manuscript versions, read [`../manuscript/CHANGELOG.md`](../manuscript/CHANGELOG.md).
 
 > **这是什么**：一篇长论文从草稿到可放行，中间必过的九道工序 ＋ 一个子工序。
 >

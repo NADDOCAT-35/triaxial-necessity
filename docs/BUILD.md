@@ -54,6 +54,6 @@ The `sn-jnl` + `ctex` failure is a known boundary: Chinese versions use `ctexart
 
 ## Related
 
-- [`MANUSCRIPT.md`](../MANUSCRIPT.md) — stable entry to the current manuscript;
-- [`CHANGELOG.md`](../CHANGELOG.md) — what changed between manuscript versions;
+- [`manuscript/MANUSCRIPT.md`](../manuscript/MANUSCRIPT.md) — stable entry to the current manuscript;
+- [`manuscript/CHANGELOG.md`](../manuscript/CHANGELOG.md) — what changed between manuscript versions;
 - [`archive/LINEAGE-CN.md`](../archive/LINEAGE-CN.md) — full version lineage.

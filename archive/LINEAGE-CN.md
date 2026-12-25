@@ -10,7 +10,7 @@ updated: 2026-12-25
 >
 > **附件（META）**
 > - [`README.md`](README.md)（本夹索引）
-> - [`CHANGELOG.md`](../CHANGELOG.md)（英文摘要）
+> - [`CHANGELOG.md`](../manuscript/CHANGELOG.md)（英文摘要）
 >
 > **各节**
 > - §一 当前版与归档：v0.5.4
@@ -21,7 +21,7 @@ updated: 2026-12-25
 
 ## 一、当前版与归档（v0.5.4）
 
-发布层摘要见 [`CHANGELOG.md`](../CHANGELOG.md)；本节只留版本口径、读法与归档边界。
+发布层摘要见 [`CHANGELOG.md`](../manuscript/CHANGELOG.md)；本节只留版本口径、读法与归档边界。
 
 ### 1.1 当前版（v0.5.4）
 
@@ -31,7 +31,7 @@ updated: 2026-12-25
 
 **改了什么**
 
-- 详细条目见 [`CHANGELOG.md`](../CHANGELOG.md) 的 v0.5.4 节；这里只留版本独有信息。
+- 详细条目见 [`CHANGELOG.md`](../manuscript/CHANGELOG.md) 的 v0.5.4 节；这里只留版本独有信息。
 - **体量与包装**：8,133 词；源稿 53,874 B，仓库去 YAML 副本 53,677 B；315 行；[`PAPER-SHA256.txt`](../manuscript/PAPER-SHA256.txt) 重算。
 
 #### 1.1.2 读法

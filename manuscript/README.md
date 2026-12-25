@@ -2,7 +2,7 @@
 repo: "triaxial-necessity"
 language: "en"
 updated: 2026-12-25
-note: Folder index for the current manuscript and its fingerprint; the stable entry remains ../MANUSCRIPT.md.
+note: Folder index for the current manuscript and its fingerprint; the stable entry is `MANUSCRIPT.md`.
 ---
 > **What this is**: the current manuscript package — text plus fingerprint.
 >
@@ -14,7 +14,8 @@ note: Folder index for the current manuscript and its fingerprint; the stable en
 
 - Current text: [`02-三轴必要性_稿子-v0.5.4.md`](02-三轴必要性_稿子-v0.5.4.md)
 - Fingerprint: [`PAPER-SHA256.txt`](PAPER-SHA256.txt)
-- Stable repository entry: [`../MANUSCRIPT.md`](../MANUSCRIPT.md)
+- Version history: [`CHANGELOG.md`](CHANGELOG.md)
+- Stable repository entry: [`MANUSCRIPT.md`](MANUSCRIPT.md)
 - Build boundary: [`../docs/BUILD.md`](../docs/BUILD.md)
 
-This folder contains the files; `../MANUSCRIPT.md` is the stable pointer to them.
+This folder contains the files; `MANUSCRIPT.md` is the stable pointer to them.

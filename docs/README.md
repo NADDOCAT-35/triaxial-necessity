@@ -20,5 +20,5 @@ note: Entry for the docs folder; BUILD and FEEDBACK are support documents, not t
 ## Related
 
 - [`../README.md`](../README.md) — repository entry;
-- [`../MANUSCRIPT.md`](../MANUSCRIPT.md) — stable manuscript entry;
+- [`../manuscript/MANUSCRIPT.md`](../manuscript/MANUSCRIPT.md) — stable manuscript entry;
 - [`../manuscript/README.md`](../manuscript/README.md) — current manuscript and fingerprint.
