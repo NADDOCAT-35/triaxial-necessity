@@ -6,7 +6,7 @@ updated: 2026-12-25
 # Archive — turning-point versions
 
 **Nine versions, not thirty-six.** This folder keeps the first and last version of each closed minor
-series (`v0.1`–`v0.4`), plus the opening `v0.5.1`; the current `v0.5.4` (tagged) lives at the repository root.
+series (`v0.1`–`v0.4`), plus the opening `v0.5.1`; the current `v0.5.4` (tagged) lives under `manuscript/`.
 The rest are documented in [`LINEAGE-CN.md`](LINEAGE-CN.md) but not shipped as files.
 
 All files here were processed the same way as the current manuscript: **the author's wiki-style metadata block at the top was removed, the title moved to the first line, and heading levels normalised to H1/H2/H3. The body text is unchanged.**

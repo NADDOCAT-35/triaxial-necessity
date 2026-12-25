@@ -21,7 +21,7 @@ manuscript, not the repository (packaging changes such as metadata cleanup do no
 
 ## [v0.5.4] — 2026-12-25 · current version (tagged)
 
-Manuscript file: `02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
+Manuscript file: `manuscript/02-三轴必要性_稿子-v0.5.4.md` · 53,677 B in this repository (source 53,874 B) · 8,133 words
 
 ### Changed
 
